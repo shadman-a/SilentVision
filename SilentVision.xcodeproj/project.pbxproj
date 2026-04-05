@@ -256,6 +256,8 @@
 				DEVELOPMENT_TEAM = U2W5XN7UV6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Ambient AI Companion uses the camera to understand the scene around you while the app is open.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "Ambient AI Companion uses headphone motion so you can answer yes or no hands-free.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -288,6 +290,8 @@
 				DEVELOPMENT_TEAM = U2W5XN7UV6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Ambient AI Companion uses the camera to understand the scene around you while the app is open.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "Ambient AI Companion uses headphone motion so you can answer yes or no hands-free.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
